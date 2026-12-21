@@ -1,4 +1,4 @@
-# On Hypermaking - the cost collapse reaches atoms
+# On Hyperhands - the cost collapse reaches atoms
 
 Volume 2 of 2 in the On Hypercraft pair of the "On ..." series
 (`D:\Dev\repos\bookkit\SERIES.md`, hub: `mcp-central-docs/books/`).
@@ -7,6 +7,10 @@ chapter; this volume opens with the matching onboarding chapter.
 
 **Status:** scaffold 2026-12-21. Every chapter is a stub with an outline and
 `[construction]` flags. No prose yet.
+
+**Title:** renamed from On Hypermaking on 2026-12-21 (Sandra). "Hands" as in
+hired hands: the book is about the labor cost of making collapsing once the
+hands are machines.
 
 ## Thesis
 

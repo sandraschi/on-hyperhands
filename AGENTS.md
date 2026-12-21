@@ -1,4 +1,4 @@
-# on-hypermaking - notes for writing agents
+# on-hyperhands - notes for writing agents
 
 Book config: `book.toml`. Toolkit: `../bookkit` (`just build`, `just lore`, `just critic`).
 Series method: `D:\Dev\repos\bookkit\SERIES.md`. Hub: `mcp-central-docs/books/`.
