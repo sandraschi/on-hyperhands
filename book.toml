@@ -1,0 +1,51 @@
+# bookkit configuration - see D:\Dev\repos\bookkit\README.md
+[book]
+slug = "on-hypermaking"
+title = "On Hypermaking"
+subtitle = "The Cost Collapse Reaches Atoms"
+author = "Sandra Schipal"
+identifier = "urn:uuid:56b99def-36d6-498c-be6d-809376742d63"
+language = "en"
+port = 11176
+theme = "emerald"
+blurb = "Volume 2 of On Hypercraft. Software fell first; the same agents now design, simulate and drive machines that build. Ten chapters on squirters, block layers, crawlers and flybots, the old recipes they use, and who still signs the permit."
+
+[chapters]
+dir = "chapters"
+order = [
+  "00-preface.md",
+  "01-onboard.md",
+  "02-the-squirter.md",
+  "03-old-recipes.md",
+  "04-builderbot.md",
+  "05-locating-the-present.md",
+  "06-thresholds.md",
+  "07-the-zoo.md",
+  "08-clean-room-flight.md",
+  "09-the-dojo.md",
+  "10-who-signs.md",
+  "side-glossary.md",
+]
+front_matter = ["00-preface.md"]
+expected = [
+  "01-onboard.md", "02-the-squirter.md", "03-old-recipes.md", "04-builderbot.md",
+  "05-locating-the-present.md", "06-thresholds.md", "07-the-zoo.md",
+  "08-clean-room-flight.md", "09-the-dojo.md", "10-who-signs.md",
+]
+
+[lore]
+forbidden = ["skynet", "terminator"]
+mystique = ["zero-cost"]
+not_real_status = ["stub", "draft"]
+ascii = true
+
+[translate]
+languages = []
+
+[dumbdown]
+levels = []
+
+[publish]
+description = "[construction: back-cover description]"
+keywords = ["robotics", "construction", "artificial intelligence", "drones", "simulation", "earth building", "agents"]
+categories = []
